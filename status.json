@@ -233,7 +233,7 @@
       "type": "restored"
     },
     "MUN_04": {
-      "date": "2026-08-14",
+      "date": "2026-12-04",
       "type": "degraded"
     },
     "MUN_15": {
@@ -339,6 +339,10 @@
     "PA_299": {
       "date": "2026-07-26",
       "type": "degraded"
+    },
+    "PA_339": {
+      "date": "2026-12-04",
+      "type": "restored"
     },
     "PA_343": {
       "date": "2026-10-02",
@@ -541,5 +545,5 @@
       "type": "destroyed"
     }
   },
-  "updated": "2026-12-04"
+  "updated": "2026-12-05"
 }
