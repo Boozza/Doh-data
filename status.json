@@ -272,6 +272,10 @@
       "date": "2026-10-23",
       "type": "restored"
     },
+    "PA_1234": {
+      "date": "2026-12-07",
+      "type": "destroyed"
+    },
     "PA_1287": {
       "date": "2026-10-31",
       "type": "reactivated"
@@ -545,5 +549,5 @@
       "type": "destroyed"
     }
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }
