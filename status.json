@@ -460,6 +460,10 @@
       "date": "2026-11-12",
       "type": "reactivated"
     },
+    "ROM_05": {
+      "date": "2026-12-13",
+      "type": "degraded"
+    },
     "ROM_06": {
       "date": "2026-07-26",
       "type": "destroyed"
@@ -553,5 +557,5 @@
       "type": "destroyed"
     }
   },
-  "updated": "2026-12-13"
+  "updated": "2026-12-14"
 }
