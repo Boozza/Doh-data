@@ -1,5 +1,9 @@
 {
   "changes": {
+    "AMI_04": {
+      "date": "2026-12-14",
+      "type": "degraded"
+    },
     "AVI_05": {
       "date": "2026-11-28",
       "type": "degraded"
@@ -557,5 +561,5 @@
       "type": "destroyed"
     }
   },
-  "updated": "2026-12-14"
+  "updated": "2026-12-16"
 }
