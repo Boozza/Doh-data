@@ -559,7 +559,11 @@
     "WN_54": {
       "date": "2026-07-18",
       "type": "destroyed"
+    },
+    "PA_307": {
+      "type": "degraded",
+      "date": "2026-12-16"
     }
   },
-  "updated": "2026-12-16"
+  "updated": "2026-12-18"
 }
