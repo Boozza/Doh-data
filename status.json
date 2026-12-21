@@ -563,7 +563,19 @@
     "PA_307": {
       "type": "degraded",
       "date": "2026-12-16"
+    },
+    "GNV_08": {
+      "type": "degraded",
+      "date": "2026-12-20"
+    },
+    "GNV_01": {
+      "type": "destroyed",
+      "date": "2026-12-20"
+    },
+    "PA_1552": {
+      "type": "destroyed",
+      "date": "2026-12-20"
     }
   },
-  "updated": "2026-12-20"
+  "updated": "2026-12-21"
 }
