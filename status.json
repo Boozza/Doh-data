@@ -575,6 +575,650 @@
     "PA_1552": {
       "type": "destroyed",
       "date": "2026-12-20"
+    },
+    "BGK_05": {
+      "type": "degraded",
+      "date": "2026-05-09"
+    },
+    "BGK_18": {
+      "type": "degraded",
+      "date": "2025-12-09"
+    },
+    "BGK_19": {
+      "type": "reactivated",
+      "date": "2025-11-09"
+    },
+    "BGK_27": {
+      "type": "reactivated",
+      "date": "2025-11-08"
+    },
+    "BGK_29": {
+      "type": "reactivated",
+      "date": "2025-11-09"
+    },
+    "BGK_35": {
+      "type": "reactivated",
+      "date": "2025-11-08"
+    },
+    "BGK_40": {
+      "type": "destroyed",
+      "date": "2026-02-04"
+    },
+    "BGK_43": {
+      "type": "destroyed",
+      "date": "2025-11-29"
+    },
+    "BGK_44": {
+      "type": "reactivated",
+      "date": "2025-11-09"
+    },
+    "BGK_47": {
+      "type": "destroyed",
+      "date": "2025-11-29"
+    },
+    "BGK_50": {
+      "type": "destroyed",
+      "date": "2025-12-09"
+    },
+    "LA_100": {
+      "type": "destroyed",
+      "date": "2026-03-08"
+    },
+    "LA_105": {
+      "type": "destroyed",
+      "date": "2026-04-04"
+    },
+    "LA_131": {
+      "type": "destroyed",
+      "date": "2026-03-13"
+    },
+    "LA_134": {
+      "type": "degraded",
+      "date": "2026-03-05"
+    },
+    "LA_202": {
+      "type": "destroyed",
+      "date": "2025-06-28"
+    },
+    "LA_204": {
+      "type": "degraded",
+      "date": "2026-03-15"
+    },
+    "LA_207": {
+      "type": "degraded",
+      "date": "2026-03-08"
+    },
+    "LA_36": {
+      "type": "destroyed",
+      "date": "2026-03-15"
+    },
+    "LA_57": {
+      "type": "destroyed",
+      "date": "2025-05-07"
+    },
+    "LA_63": {
+      "type": "destroyed",
+      "date": "2026-03-05"
+    },
+    "LA_88": {
+      "type": "destroyed",
+      "date": "2026-03-05"
+    },
+    "LA_90": {
+      "type": "destroyed",
+      "date": "2026-03-05"
+    },
+    "LDN_110": {
+      "type": "destroyed",
+      "date": "2025-09-01"
+    },
+    "LDN_116": {
+      "type": "degraded",
+      "date": "2024-07-08"
+    },
+    "LDN_129": {
+      "type": "degraded",
+      "date": "2026-05-07"
+    },
+    "LDN_130": {
+      "type": "degraded",
+      "date": "2024-05-18"
+    },
+    "LDN_179": {
+      "type": "degraded",
+      "date": "2026-06-27"
+    },
+    "LDN_181": {
+      "type": "destroyed",
+      "date": "2026-04-10"
+    },
+    "LDN_31": {
+      "type": "destroyed",
+      "date": "2025-10-13"
+    },
+    "LDN_44": {
+      "type": "degraded",
+      "date": "2024-08-21"
+    },
+    "LDN_82": {
+      "type": "reactivated",
+      "date": "2025-10-09"
+    },
+    "LDN_83": {
+      "type": "reactivated",
+      "date": "2025-10-09"
+    },
+    "LDN_84": {
+      "type": "degraded",
+      "date": "2026-02-21"
+    },
+    "LDN_88": {
+      "type": "destroyed",
+      "date": "2025-06-23"
+    },
+    "LDN_92": {
+      "type": "reactivated",
+      "date": "2025-10-13"
+    },
+    "NY_101": {
+      "type": "destroyed",
+      "date": "2025-10-16"
+    },
+    "NY_148": {
+      "type": "destroyed",
+      "date": "2026-01-06"
+    },
+    "NY_156": {
+      "type": "destroyed",
+      "date": "2026-01-21"
+    },
+    "NY_157": {
+      "type": "degraded",
+      "date": "2025-06-29"
+    },
+    "NY_162": {
+      "type": "degraded",
+      "date": "2026-03-24"
+    },
+    "NY_165": {
+      "type": "destroyed",
+      "date": "2025-09-27"
+    },
+    "NY_170": {
+      "type": "degraded",
+      "date": "2024-10-09"
+    },
+    "NY_176": {
+      "type": "destroyed",
+      "date": "2026-05-08"
+    },
+    "NY_189": {
+      "type": "destroyed",
+      "date": "2025-09-01"
+    },
+    "NY_27": {
+      "type": "destroyed",
+      "date": "2025-07-22"
+    },
+    "NY_36": {
+      "type": "destroyed",
+      "date": "2026-03-14"
+    },
+    "PA_09": {
+      "type": "reactivated",
+      "date": "2025-10-03"
+    },
+    "PA_100": {
+      "type": "degraded",
+      "date": "2025-06-11"
+    },
+    "PA_1025": {
+      "type": "reactivated",
+      "date": "2025-07-08"
+    },
+    "PA_1037": {
+      "type": "degraded",
+      "date": "2026-06-21"
+    },
+    "PA_1056": {
+      "type": "restored",
+      "date": "2025-06-30"
+    },
+    "PA_1060": {
+      "type": "restored",
+      "date": "2025-06-30"
+    },
+    "PA_1094": {
+      "type": "destroyed",
+      "date": "2025-10-19"
+    },
+    "PA_116": {
+      "type": "destroyed",
+      "date": "2026-06-27"
+    },
+    "PA_117": {
+      "type": "reactivated",
+      "date": "2025-05-09"
+    },
+    "PA_1204": {
+      "type": "degraded",
+      "date": "2025-10-06"
+    },
+    "PA_1223": {
+      "type": "destroyed",
+      "date": "2026-05-03"
+    },
+    "PA_1268": {
+      "type": "destroyed",
+      "date": "2025-09-17"
+    },
+    "PA_128": {
+      "type": "destroyed",
+      "date": "2025-08-22"
+    },
+    "PA_1286": {
+      "type": "destroyed",
+      "date": "2025-06-25"
+    },
+    "PA_1293": {
+      "type": "reactivated",
+      "date": "2025-11-30"
+    },
+    "PA_1295": {
+      "type": "reactivated",
+      "date": "2025-07-08"
+    },
+    "PA_1306": {
+      "type": "destroyed",
+      "date": "2026-02-26"
+    },
+    "PA_1334": {
+      "type": "reactivated",
+      "date": "2025-05-02"
+    },
+    "PA_1391": {
+      "type": "destroyed",
+      "date": "2026-03-07"
+    },
+    "PA_1400": {
+      "type": "destroyed",
+      "date": "2025-10-09"
+    },
+    "PA_143": {
+      "type": "destroyed",
+      "date": "2025-06-29"
+    },
+    "PA_1435": {
+      "type": "destroyed",
+      "date": "2026-01-16"
+    },
+    "PA_146": {
+      "type": "restored",
+      "date": "2025-06-30"
+    },
+    "PA_148": {
+      "type": "destroyed",
+      "date": "2025-07-09"
+    },
+    "PA_164": {
+      "type": "reactivated",
+      "date": "2025-10-09"
+    },
+    "PA_167": {
+      "type": "destroyed",
+      "date": "2025-12-24"
+    },
+    "PA_173": {
+      "type": "reactivated",
+      "date": "2025-05-09"
+    },
+    "PA_177": {
+      "type": "destroyed",
+      "date": "2025-07-05"
+    },
+    "PA_213": {
+      "type": "degraded",
+      "date": "2026-04-16"
+    },
+    "PA_235": {
+      "type": "reactivated",
+      "date": "2025-09-07"
+    },
+    "PA_247": {
+      "type": "degraded",
+      "date": "2026-05-19"
+    },
+    "PA_249": {
+      "type": "degraded",
+      "date": "2025-06-20"
+    },
+    "PA_254": {
+      "type": "destroyed",
+      "date": "2026-06-19"
+    },
+    "PA_269": {
+      "type": "destroyed",
+      "date": "2025-07-27"
+    },
+    "PA_279": {
+      "type": "reactivated",
+      "date": "2025-07-08"
+    },
+    "PA_280": {
+      "type": "reactivated",
+      "date": "2025-07-31"
+    },
+    "PA_283": {
+      "type": "destroyed",
+      "date": "2025-07-18"
+    },
+    "PA_288": {
+      "type": "reactivated",
+      "date": "2025-07-08"
+    },
+    "PA_290": {
+      "type": "reactivated",
+      "date": "2025-05-09"
+    },
+    "PA_298": {
+      "type": "reactivated",
+      "date": "2025-05-09"
+    },
+    "PA_300": {
+      "type": "degraded",
+      "date": "2026-04-20"
+    },
+    "PA_301": {
+      "type": "reactivated",
+      "date": "2025-05-09"
+    },
+    "PA_302": {
+      "type": "destroyed",
+      "date": "2025-10-19"
+    },
+    "PA_31": {
+      "type": "reactivated",
+      "date": "2025-09-08"
+    },
+    "PA_313": {
+      "type": "reactivated",
+      "date": "2025-05-09"
+    },
+    "PA_316": {
+      "type": "degraded",
+      "date": "2025-09-25"
+    },
+    "PA_324": {
+      "type": "reactivated",
+      "date": "2025-05-09"
+    },
+    "PA_338": {
+      "type": "destroyed",
+      "date": "2025-10-27"
+    },
+    "PA_345": {
+      "type": "destroyed",
+      "date": "2025-05-18"
+    },
+    "PA_35": {
+      "type": "degraded",
+      "date": "2025-05-21"
+    },
+    "PA_381": {
+      "type": "reactivated",
+      "date": "2025-12-19"
+    },
+    "PA_384": {
+      "type": "reactivated",
+      "date": "2025-07-31"
+    },
+    "PA_387": {
+      "type": "degraded",
+      "date": "2025-12-03"
+    },
+    "PA_399": {
+      "type": "degraded",
+      "date": "2025-12-30"
+    },
+    "PA_419": {
+      "type": "reactivated",
+      "date": "2025-10-03"
+    },
+    "PA_420": {
+      "type": "reactivated",
+      "date": "2025-10-03"
+    },
+    "PA_45": {
+      "type": "reactivated",
+      "date": "2025-12-19"
+    },
+    "PA_46": {
+      "type": "destroyed",
+      "date": "2025-07-03"
+    },
+    "PA_465": {
+      "type": "destroyed",
+      "date": "2025-05-05"
+    },
+    "PA_513": {
+      "type": "reactivated",
+      "date": "2026-02-11"
+    },
+    "PA_526": {
+      "type": "destroyed",
+      "date": "2026-06-01"
+    },
+    "PA_531": {
+      "type": "degraded",
+      "date": "2026-03-27"
+    },
+    "PA_541": {
+      "type": "reactivated",
+      "date": "2025-05-09"
+    },
+    "PA_542": {
+      "type": "reactivated",
+      "date": "2025-10-05"
+    },
+    "PA_555": {
+      "type": "reactivated",
+      "date": "2025-10-03"
+    },
+    "PA_558": {
+      "type": "reactivated",
+      "date": "2025-11-30"
+    },
+    "PA_559": {
+      "type": "destroyed",
+      "date": "2026-05-16"
+    },
+    "PA_562": {
+      "type": "destroyed",
+      "date": "2026-06-15"
+    },
+    "PA_571": {
+      "type": "degraded",
+      "date": "2025-06-05"
+    },
+    "PA_594": {
+      "type": "reactivated",
+      "date": "2025-10-03"
+    },
+    "PA_611": {
+      "type": "destroyed",
+      "date": "2025-07-18"
+    },
+    "PA_631": {
+      "type": "destroyed",
+      "date": "2025-07-23"
+    },
+    "PA_632": {
+      "type": "degraded",
+      "date": "2026-04-21"
+    },
+    "PA_633": {
+      "type": "degraded",
+      "date": "2025-05-20"
+    },
+    "PA_638": {
+      "type": "reactivated",
+      "date": "2026-02-11"
+    },
+    "PA_644": {
+      "type": "degraded",
+      "date": "2025-07-02"
+    },
+    "PA_66": {
+      "type": "destroyed",
+      "date": "2026-03-27"
+    },
+    "PA_67": {
+      "type": "destroyed",
+      "date": "2026-03-27"
+    },
+    "PA_675": {
+      "type": "destroyed",
+      "date": "2025-10-17"
+    },
+    "PA_68": {
+      "type": "destroyed",
+      "date": "2026-03-27"
+    },
+    "PA_696": {
+      "type": "reactivated",
+      "date": "2026-02-11"
+    },
+    "PA_697": {
+      "type": "reactivated",
+      "date": "2026-02-11"
+    },
+    "PA_750": {
+      "type": "degraded",
+      "date": "2025-07-19"
+    },
+    "PA_751": {
+      "type": "reactivated",
+      "date": "2025-05-09"
+    },
+    "PA_762": {
+      "type": "destroyed",
+      "date": "2026-05-24"
+    },
+    "PA_773": {
+      "type": "reactivated",
+      "date": "2026-05-14"
+    },
+    "PA_778": {
+      "type": "degraded",
+      "date": "2025-08-22"
+    },
+    "PA_779": {
+      "type": "degraded",
+      "date": "2025-08-22"
+    },
+    "PA_786": {
+      "type": "destroyed",
+      "date": "2025-08-22"
+    },
+    "PA_788": {
+      "type": "degraded",
+      "date": "2025-08-22"
+    },
+    "PA_791": {
+      "type": "destroyed",
+      "date": "2025-08-22"
+    },
+    "PA_792": {
+      "type": "destroyed",
+      "date": "2025-08-22"
+    },
+    "PA_794": {
+      "type": "destroyed",
+      "date": "2025-08-22"
+    },
+    "PA_796": {
+      "type": "reactivated",
+      "date": "2025-07-23"
+    },
+    "PA_800": {
+      "type": "restored",
+      "date": "2026-03-29"
+    },
+    "PA_804": {
+      "type": "destroyed",
+      "date": "2025-08-22"
+    },
+    "PA_805": {
+      "type": "destroyed",
+      "date": "2025-08-22"
+    },
+    "PA_834": {
+      "type": "destroyed",
+      "date": "2026-01-12"
+    },
+    "PA_850": {
+      "type": "destroyed",
+      "date": "2025-08-23"
+    },
+    "PA_861": {
+      "type": "destroyed",
+      "date": "2025-07-20"
+    },
+    "PA_89": {
+      "type": "reactivated",
+      "date": "2025-07-23"
+    },
+    "PA_919": {
+      "type": "destroyed",
+      "date": "2025-11-14"
+    },
+    "PA_920": {
+      "type": "degraded",
+      "date": "2025-04-04"
+    },
+    "PA_949": {
+      "type": "degraded",
+      "date": "2026-06-05"
+    },
+    "PA_958": {
+      "type": "destroyed",
+      "date": "2026-02-16"
+    },
+    "PA_969": {
+      "type": "destroyed",
+      "date": "2025-05-25"
+    },
+    "PA_97": {
+      "type": "reactivated",
+      "date": "2025-09-07"
+    },
+    "PA_98": {
+      "type": "destroyed",
+      "date": "2025-08-25"
+    },
+    "PA_980": {
+      "type": "destroyed",
+      "date": "2025-07-18"
+    },
+    "PA_99": {
+      "type": "destroyed",
+      "date": "2025-08-25"
+    },
+    "PA_993": {
+      "type": "degraded",
+      "date": "2025-03-20"
+    },
+    "ROM_19": {
+      "type": "destroyed",
+      "date": "2025-04-23"
+    },
+    "ROM_41": {
+      "type": "destroyed",
+      "date": "2025-05-25"
+    },
+    "ROM_47": {
+      "type": "destroyed",
+      "date": "2026-02-23"
     }
   },
   "updated": "2026-12-21"
