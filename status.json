@@ -1223,7 +1223,19 @@
     "LDN_53": {
       "type": "destroyed",
       "date": "2026-12-22"
+    },
+    "MAN_05": {
+      "type": "degraded",
+      "date": "2026-12-23"
+    },
+    "MAN_10": {
+      "type": "degraded",
+      "date": "2026-12-23"
+    },
+    "MAN_13": {
+      "type": "degraded",
+      "date": "2026-12-23"
     }
   },
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }
