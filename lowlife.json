@@ -1,0 +1,131 @@
+{
+ "v": 1,
+ "updated": "2026-12-25",
+ "about": "Invaders placed low: on the ground, a kerb, a step or the foot of a wall. s = where to look; u = 1 when the code is not confirmed.",
+ "items": {
+  "PA_117": {
+   "s": "paving stones"
+  },
+  "PA_230": {
+   "s": "low concrete bollard",
+   "u": 1
+  },
+  "PA_287": {
+   "s": "ground, pedestrian crossing"
+  },
+  "PA_290": {
+   "s": "asphalt by the kerb"
+  },
+  "PA_297": {
+   "s": "asphalt, pavement"
+  },
+  "PA_298": {
+   "s": "pavement at the foot of a wall"
+  },
+  "PA_299": {
+   "s": "asphalt"
+  },
+  "PA_311": {
+   "s": "kerb or step",
+   "u": 1
+  },
+  "PA_313": {
+   "s": "asphalt, crossing"
+  },
+  "PA_324": {
+   "s": "asphalt, pavement"
+  },
+  "PA_558": {
+   "s": "foot of a stone wall"
+  },
+  "PA_689": {
+   "s": "kerb or low wall"
+  },
+  "LDN_102": {
+   "s": "foot of a concrete step"
+  },
+  "LDN_44": {
+   "s": "white wall, ankle height"
+  },
+  "LDN_49": {
+   "s": "brick pillar, pavement level"
+  },
+  "LDN_53": {
+   "s": "kerb or stone step"
+  },
+  "LDN_54": {
+   "s": "low stone base"
+  },
+  "LDN_89": {
+   "s": "low marble step"
+  },
+  "MAN_16": {
+   "s": "foot of a stone wall"
+  },
+  "NCL_03": {
+   "s": "just above road level",
+   "u": 1
+  },
+  "NCL_05": {
+   "s": "steps or sign bases",
+   "u": 1
+  },
+  "NCL_06": {
+   "s": "wall under a railing"
+  },
+  "NCL_17": {
+   "s": "corner of a low brick wall"
+  },
+  "BGK_32": {
+   "s": "concrete bollard"
+  },
+  "BGK_34": {
+   "s": "base of a power box"
+  },
+  "BGK_37": {
+   "s": "base of a power box"
+  },
+  "HK_07": {
+   "s": "step riser"
+  },
+  "HK_25": {
+   "s": "step riser"
+  },
+  "HK_60": {
+   "s": "kerb under a railing",
+   "u": 1
+  },
+  "HK_92": {
+   "s": "next to steps",
+   "u": 1
+  },
+  "LA_36": {
+   "s": "kerb"
+  },
+  "ROM_59": {
+   "s": "kerb, pavement edge"
+  },
+  "NY_111": {
+   "s": "under pipes, above the pavement"
+  },
+  "AMS_07": {
+   "s": "concrete kerb",
+   "u": 1
+  },
+  "CAZ_26": {
+   "s": "ground-level concrete post"
+  },
+  "BRC_09": {
+   "s": "concrete at an entrance",
+   "u": 1
+  },
+  "BSL_02": {
+   "s": "stone step riser",
+   "u": 1
+  },
+  "WN_13": {
+   "s": "low, by the pavement",
+   "u": 1
+  }
+ }
+}
