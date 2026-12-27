@@ -1243,7 +1243,11 @@
     "MAN_29": {
       "type": "degraded",
       "date": "2026-12-24"
+    },
+    "WN_23": {
+      "type": "degraded",
+      "date": "2026-12-26"
     }
   },
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
 }
