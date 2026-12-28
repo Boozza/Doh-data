@@ -981,8 +981,8 @@
       "date": "2025-12-30"
     },
     "PA_419": {
-      "type": "reactivated",
-      "date": "2025-10-03"
+      "type": "destroyed",
+      "date": "2026-12-27"
     },
     "PA_420": {
       "type": "reactivated",
@@ -1249,5 +1249,5 @@
       "date": "2026-12-26"
     }
   },
-  "updated": "2026-12-27"
+  "updated": "2026-12-28"
 }
