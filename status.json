@@ -1251,7 +1251,15 @@
     "PA_1049": {
       "type": "destroyed",
       "date": "2026-12-28"
+    },
+    "PA_256": {
+      "type": "reactivated",
+      "date": "2026-12-31"
+    },
+    "VRN_03": {
+      "type": "degraded",
+      "date": "2026-12-31"
     }
   },
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }
